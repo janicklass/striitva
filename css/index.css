@@ -1,0 +1,87 @@
+/* === Base reset and global setup === */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000;
+}
+
+/* === Mobile-first layout === */
+.loginContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  gap: 2rem;
+}
+
+.authLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.authLinks a {
+  text-decoration: none;
+}
+
+.authLinks button {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.authLinks button:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+
+.loginContainer img {
+  max-width: 200px;
+  width: 80%;
+  height: auto;
+}
+
+/* === Larger screens: enhance === */
+@media (min-width: 601px) {
+  .loginContainer {
+    position: relative;
+    justify-content: center;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .authLinks {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    width: auto;
+    gap: 2rem;
+  }
+
+  .authLinks button {
+    width: auto;
+    padding: 0.8rem 1.8rem;
+  }
+}
